@@ -31,8 +31,47 @@ lean backtest "MomentumEquity"
 
 ## Requirements
 
-- QuantConnect account or LEAN CLI
 - Python 3.8+
+- QuantConnect LEAN CLI (`lean` command) for local backtesting
+
+## Installation
+
+The repository does not include a `requirements.txt`. The primary dependency for local execution is the LEAN CLI, which can be installed via:
+
+```bash
+pip install lean
+```
+
+## Configuration
+
+No environment variables are required by the scripts in this repository.
+
+## Features
+
+- **Momentum Equity Strategy** – monthly rebalancing based on 12‑1 momentum factor.
+- **Mean Reversion ATR Strategy** – Z‑score entry with ATR‑based stop loss.
+- **Portfolio Rebalance** – equal‑weight multi‑asset portfolio with drift threshold.
+- **Options Hedge** – delta‑neutral hedge using SPY put options.
+- **Triangular Arbitrage** – crypto cross‑exchange arbitrage scanner.
+- **Rank‑Based Strangle** – uses external ranking data (Quandl or CSV) to trigger option strangle positions.
+- **Opening Range Breakout (ORB)** – selects high‑volume stocks and trades based on opening range breakout logic.
+
+## Project Structure
+
+```
+LICENSE
+README.md
+QuantConnect/
+  script.py
+  README.txt
+QuantORB/
+  AlgorithmImports.py
+  script.py
+  Readme.md
+QC online from Offline/
+  script.py
+  README.md
+```
 
 ## License
 
